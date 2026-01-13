@@ -1,0 +1,7 @@
+{
+  "name": "DICREP - Plataforma de Economía Circular",
+  "description": "Demo de plataforma de remates asíncronos sin martillero para la gestión de bienes fiscales y economía circular, incluyendo vitrina pública, panel de participante y administración.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
